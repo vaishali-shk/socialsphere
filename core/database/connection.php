@@ -1,5 +1,5 @@
 <?php 
-	$dsn = 'mysql:host=localhost; dbname=tweety';
+	$dsn = 'mysql:host=localhost; dbname=twitter';
 	$user = 'root';
 	$password = '';
  

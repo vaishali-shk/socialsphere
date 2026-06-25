@@ -52,7 +52,7 @@
 <html>
 
 <head>
-    <title>Edit Profile - Twitter</title>
+    <title>Edit Profile - Social Sphere</title>
     <meta charset="UTF-8" />
     
     <link rel="shortcut icon" type="image/x-icon" href="./assets/images/bird.svg">

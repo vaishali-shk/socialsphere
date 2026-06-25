@@ -16,8 +16,9 @@
 ?>
            <div class="sidebar">
             <ul style="list-style:none;">
-                <li><i class="fa fa-twitter" style="color:#50b7f5;font-size:10px;"></i></li>
-                <li class="active_menu"><a href='<?php echo BASE_URL; ?>home.php'><i class="fa fa-home" style="color:#50b7f5;"></i><span style="color:#50b7f5;">Home</span></a></li>
+                <li>
+                    <img style="height:60px;" src="./assets/images/logo.png" alt=""></li>
+                <li class="active_menu"><a href='<?php echo BASE_URL; ?>home.php'><i class="fa fa-home" style="color:#FCA128;"></i><span style="color:#FCA128;">Home</span></a></li>
                 <?php if ( $getFromU->loggedIn() === true ) {
                 ?>
                 <li><a href=""><i class="fa fa-hashtag"></i><span>Explore</span></a></li>

@@ -8,14 +8,14 @@
 <html>
 
 <head>
-    <title>Twitter</title>
+    <title>Social Sphere</title>
     <meta charset="UTF-8" />
     
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css"/>
 		<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
 
 
-    <link rel="shortcut icon" type="image/x-icon" href="./assets/images/bird.svg">
+    <!-- <link rel="shortcut icon" type="image/x-icon" href="./assets/images/bird.svg"> -->
 
     <link rel="stylesheet" href="assets/css/style-complete.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
@@ -66,9 +66,9 @@
                         <?php include 'includes/login.php';?>
 
                         <div class="middle">
-                            <i class="fa fa-twitter" style="font-size:50px;"></i>
-                            <h1>See what's happening in<br />the world right now</h1>
-                            <span>Join Twitter today.</span>
+                        <img style="height:60px;" src="./assets/images/logo.png" alt="">
+                            <h1>Sign Up!</h1>
+                            <span>Join Social Sphere today.</span>
                         </div>
 
                         <?php include 'includes/signup-form.php';?>
