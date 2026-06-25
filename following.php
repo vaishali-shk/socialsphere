@@ -1,4 +1,5 @@
 <?php 
+	// Following page logic
  	if(isset($_GET['username']) === true && empty($_GET['username']) === false){
 		include 'core/init.php';
 		$username    = $getFromU->checkInput($_GET['username']);
